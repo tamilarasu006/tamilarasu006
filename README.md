@@ -1,44 +1,200 @@
-<h1 align="center">Hi, I'm Tamilarasu 👋</h1>
-<h3 align="center">Full-Stack Developer · AI Agent Systems · UAV & Aviation Tech</h3>
+# 👋 Hi, I'm Tamilarasu V
+
+### Full-Stack Developer | Cybersecurity Enthusiast | AI & Machine Learning Explorer
 
 <p align="center">
-  I build production-structured systems across the stack — from real-time telemetry dashboards to AI agent frameworks — with a particular pull toward UAV/aviation applications.
+  <a href="https://tamilarasu-v-portfolio.netlify.app">
+    <img src="https://img.shields.io/badge/🌐%20My%20Portfolio-Visit%20Website-000000?style=for-the-badge" />
+  </a>
+  <a href="https://www.linkedin.com/in/tamilarasu-vadivel-72ba08316">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
 </p>
 
 ---
 
-### 🔭 What I'm working on
+## 🚀 About Me
 
-- **OpenDEMON** — a personal AI agent framework: Python/FastAPI backend, React + TypeScript frontend, optional Rust extensions, packaged as a Tauri desktop app
-- **UAV Data Monitoring Dashboard** — a production-structured telemetry system: React/Vite/Tailwind frontend, Express + Socket.IO backend, JWT auth, Mongoose models, real-time alert rules, and a telemetry simulator
-- Exploring alternative jet fuels, UAV battery management, and distributed propulsion systems on the side
+I'm a developer interested in building practical software solutions across
+full-stack development, cybersecurity, artificial intelligence, and machine learning.
 
-### 🛠️ Tech I work with
+I enjoy turning ideas into working applications and continuously learning
+new technologies.
 
-**Frontend:** React · Vite · TypeScript · Tailwind CSS
-**Backend:** Node.js · Express · Python · FastAPI · Socket.IO
-**Data & Infra:** MongoDB / Mongoose · JWT Auth · Real-time pipelines
-**Other:** Rust (extensions) · Tauri · AI-assisted / agentic coding workflows
+🌐 **Portfolio:**  
+https://tamilarasu-v-portfolio.netlify.app
 
-### 📌 Featured projects
+💻 **GitHub:**  
+https://github.com/tamilarasu006
 
-| Project | Description |
-|---|---|
-| [UAV-Dashboard](https://github.com/tamilarasu006/UAV-Dashboard) | Real-time UAV telemetry dashboard with alerting, simulated data feed, and auth |
-| [Demon-AI](https://github.com/tamilarasu006/Demon-AI) | Core of the OpenDEMON AI agent framework |
-| [ML-project](https://github.com/tamilarasu006/ML-project) | House price prediction using regression analysis |
-| [Faceprep](https://github.com/tamilarasu006/Faceprep) | JavaScript project — interview/prep tooling |
+💼 **LinkedIn:**  
+https://www.linkedin.com/in/tamilarasu-vadivel-72ba08316
 
-### 🌱 Currently exploring
+---
 
-Sustainable aviation fuel comparisons, UAV distributed propulsion architectures, and making agentic AI tools more reliable in real dev workflows.
+## 🛠️ Skills
 
-### 📫 Reach me
+### 💻 Programming
 
-Feel free to open an issue on any repo or connect here on GitHub.
+- Python
+- Java
+- JavaScript
+- HTML
+- CSS
 
-<!--
-Tip: this file lives in a special repo named exactly after your username
-(tamilarasu006/tamilarasu006) — GitHub auto-renders it at the top of your profile.
--->
-https://tamilarasu-v-portfolio.netlify.app/
+### ⚛️ Frontend
+
+- React
+- Vite
+- Tailwind CSS
+
+### 🖥️ Backend
+
+- Node.js
+- Express.js
+- REST APIs
+
+### 🗄️ Database
+
+- MySQL
+- PostgreSQL
+
+### 🤖 AI / Machine Learning
+
+- Machine Learning
+- Natural Language Processing
+- NLTK
+- AI Agents
+- Local-first AI
+
+### 🔐 Cybersecurity
+
+- Cybersecurity Fundamentals
+- Security & Risk Management
+
+### 🔧 Tools
+
+- Git
+- GitHub
+- VS Code
+- Antigravity IDE
+
+---
+
+# 🚀 Featured Projects
+
+## 🏢 TAMILARASU ENTERPRISES
+
+A full-stack business platform with customer and admin functionality.
+
+**Technologies:**
+
+`React` `Node.js` `Express.js` `PostgreSQL` `Prisma` `Socket.IO`
+
+🔗 Repository:  
+https://github.com/tamilarasu006/TAMILARASU-ENTERPRISES
+
+---
+
+## 🤖 SMS Spam Detection
+
+Machine learning project for classifying SMS messages as Spam or Ham.
+
+**Technologies:**
+
+`Python` `Machine Learning` `NLTK` `NLP`
+
+---
+
+## 🏠 Flat Maintenance Service
+
+A web application concept for managing apartment/flat maintenance services.
+
+**Technologies:**
+
+`React` `Node.js` `MySQL`
+
+---
+
+## 🧠 DEMON — Local-First Personal AI
+
+A personal AI concept focused on local-first agents, evaluation,
+performance measurement, and local trace learning.
+
+---
+
+## 🚁 UAV Data Monitoring Dashboard
+
+A dashboard concept for monitoring UAV data and system information.
+
+**Technologies:**
+
+`React` `Node.js` `Data Visualization`
+
+---
+
+## ⚡ UAV Fuel-Cell Battery System
+
+Research and prototype work focused on hybrid hydrogen fuel-cell
+and battery systems for UAV applications.
+
+---
+
+# 🎓 Education
+
+**Bachelor's Degree (UG)**  
+Takshashila University, Tindivanam
+
+---
+
+# 📜 Certifications & Achievements
+
+- Cyber Security — TECH MAHENDRA
+- Web Designing and Development — Skill India
+- Software Engineering — Skill India
+- Google Student Ambassador
+- NSSC IIT Kharagpur Student Ambassador
+
+---
+
+# 📊 GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tamilarasu006&show_icons=true&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tamilarasu006&theme=dark" />
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://tamilarasu-v-portfolio.netlify.app">
+🌐 Portfolio
+</a>
+&nbsp;&nbsp;|&nbsp;&nbsp;
+
+<a href="https://www.linkedin.com/in/tamilarasu-vadivel-72ba08316">
+💼 LinkedIn
+</a>
+&nbsp;&nbsp;|&nbsp;&nbsp;
+
+<a href="https://github.com/tamilarasu006">
+💻 GitHub
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+**Let's build something useful together. 🚀**
+
+</p>
